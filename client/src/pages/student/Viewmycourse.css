@@ -1,0 +1,128 @@
+.viewmycourse-page {
+  min-height: 100vh;
+  width: 100%;
+  padding: 40px 60px;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  box-sizing: border-box;
+  color: #ffffff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.page-title {
+  font-size: 30px;
+  margin-bottom: 35px;
+  font-weight: 600;
+}
+
+
+.mycourse-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 35px;
+}
+
+
+.mycourse-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(14px);
+  border-radius: 18px;
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.35s ease;
+}
+
+.mycourse-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+
+.course-title {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.course-description {
+  font-size: 14px;
+  line-height: 1.6;
+  opacity: 0.85;
+  margin-bottom: 14px;
+}
+
+.course-price {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+
+
+.lesson-container {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 22px;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.lesson-card {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 12px 14px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.lesson-title {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.lesson-video {
+  font-size: 13px;
+  opacity: 0.75;
+  word-break: break-all;
+}
+
+
+.course-actions {
+  display: flex;
+  gap: 14px;
+}
+
+.progress-btn,
+.view-btn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+}
+
+.progress-btn {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+.view-btn {
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+  color: #000;
+}
+
+.progress-btn:hover,
+.view-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+
+@media (max-width: 768px) {
+  .viewmycourse-page {
+    padding: 25px;
+  }
+
+  .course-actions {
+    flex-direction: column;
+  }
+}

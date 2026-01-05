@@ -1,0 +1,79 @@
+/* ===== Page Wrapper ===== */
+.home-container {
+  min-height: calc(100vh - 64px); /* accounts for navbar */
+  display: flex;
+  background:
+    radial-gradient(circle at top left, #38bdf8, transparent 35%),
+    radial-gradient(circle at bottom right, #6366f1, transparent 35%),
+    linear-gradient(135deg, #020617, #0f172a);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  width: 260px;
+  padding: 24px 18px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow:
+    inset -1px 0 0 rgba(255, 255, 255, 0.12),
+    6px 0 20px rgba(0, 0, 0, 0.35);
+}
+
+/* Sidebar title */
+.sidebar-title {
+  color: #f8fafc;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 22px;
+  letter-spacing: 0.6px;
+}
+
+/* Links */
+.sidebar-link {
+  display: block;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 14px;
+  color: #e5e7eb;
+  background: rgba(255, 255, 255, 0.06);
+  transition: all 0.25s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-link:hover {
+  background: rgba(255, 255, 255, 0.16);
+  transform: translateX(4px);
+  color: #38bdf8;
+}
+
+/* ===== Main Content ===== */
+.content {
+  flex: 1;
+  padding: 28px;
+  color: #f8fafc;
+  animation: fadeIn 0.5s ease;
+}
+
+/* ===== Unauthorized ===== */
+.unauthorized {
+  color: #f87171;
+  text-align: center;
+  margin-top: 40px;
+  font-size: 20px;
+}
+
+/* ===== Animation ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

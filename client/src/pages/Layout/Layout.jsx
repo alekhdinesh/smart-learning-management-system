@@ -1,0 +1,22 @@
+import React from 'react'
+
+
+import { Outlet, useLocation } from 'react-router'
+import Navbar from './Navbar'
+
+function Layout() {
+  const location = useLocation()
+
+  const hideNavbar =
+    location.pathname === '/' ||
+    location.pathname === '/register'
+
+  return (
+    <>
+      {!hideNavbar && <Navbar />}
+      <Outlet />
+    </>
+  )
+}
+
+export default Layout
